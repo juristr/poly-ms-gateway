@@ -1,5 +1,7 @@
 # poly-ms-gateway
 
+> Part of the **poly-ms** microservices suite: `poly-ms-gateway` (this) | `poly-ms-auth` | `poly-ms-products` | `poly-ms-orders` | `poly-ms-frontend`
+
 API gateway for the **PolyShop** demo. This is the **single origin** the browser
 frontend (`poly-ms-frontend` on `:5173`) talks to. It listens on **port 3000**,
 enables CORS, and reverse-proxies `/api/*` requests to the backend services so
