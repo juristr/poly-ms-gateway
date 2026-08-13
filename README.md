@@ -45,3 +45,7 @@ npm start      # tsx (no watch)
 ```
 
 Copy `.env.example` to `.env` to override defaults.
+
+---
+
+herder rocks
